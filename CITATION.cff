@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: If you use or adapt this work, please cite it as below.
+type: software
+title: "Awesome construction MCP servers"
+abstract: "A curated list of MCP servers that connect AI assistants to construction software and data (BIM, CAD, project management, scheduling, estimating, codes), verified against the GitHub API with an honest caveat per entry."
+authors:
+  - name: Constructelligence
+    website: https://constructelligence.co
+repository-code: https://github.com/constructelligence-lab/awesome-construction-mcp-servers
+url: https://constructelligence.co
+license: CC-BY-4.0
+date-released: 2026-12-01
+keywords:
+  - "construction"
+  - "Model Context Protocol"
+  - "BIM"
+  - "Revit"
+  - "Procore"
+  - "AI"
+  - "MCP"
+  - "curated list"
