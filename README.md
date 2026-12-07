@@ -27,7 +27,7 @@ other, and some have no licence at all.
   live model or account.
 
 <!-- begin:index -->
-*59 servers checked against the GitHub API on 2026-12-01. Licence, language, last commit and archived status are read from the API, not typed by hand.*
+*59 servers checked against the GitHub API on 2026-12-07. Licence, language, last commit and archived status are read from the API, not typed by hand.*
 
 ### Revit and BIM authoring
 
@@ -38,15 +38,15 @@ Servers that let an assistant read and change a Revit model. This is the busiest
 | [revit-mcp](https://github.com/mcp-servers-for-revit/revit-mcp) *(archived)* | The original Revit MCP server, now archived in favour of the mcp-servers-for-revit monorepo | Read-only and unmaintained; listed because older tutorials and forks still point at it | MIT | TypeScript | 2026-02-25 |
 | [mcp-servers-for-revit](https://github.com/mcp-servers-for-revit/mcp-servers-for-revit) | Three-part bridge (TypeScript MCP server, Revit plugin and command set) that lets an AI client read, create, modify and delete elements in a Revit project | Edits a live model, so work on a copy; the repository's GitHub description still calls it a fork of the original revit-mcp, which this monorepo replaced | MIT | C# | 2026-04-05 |
 | [REVIT_MCP_study](https://github.com/shuotao/REVIT_MCP_study) | Tutorial repository on building a Revit MCP: a server forwards tool calls to a local Revit add-in that runs the Revit API workflow, with a demo video and a Traditional Chinese README | No licence declared, so you may read it but should not assume you can reuse it | none declared | C# | 2026-10-23 |
-| [Horizun Revit MCP](https://github.com/HorizunGroup/horizun-revit-mcp) | Free add-in and MCP server for Revit 2023 to 2027 with a Windows installer; its README counts 110 tools for architectural and structural modelling | Tool counts are the project's own claims; created August 2026, so young | Apache-2.0 | C# | 2026-11-26 |
+| [Horizun Revit MCP](https://github.com/HorizunGroup/horizun-revit-mcp) | Free add-in and MCP server for Revit 2023 to 2027 with a Windows installer; its README counts 110 tools for architectural and structural modelling | Tool counts are the project's own claims; created August 2026, so young | Apache-2.0 | C# | 2026-12-05 |
 | [revit-mcp-server (LuDattilo)](https://github.com/LuDattilo/revit-mcp-server) | Revit 2023 to 2026 MCP server; its README lists 138 tools for project info, model authoring and more (its GitHub description says 80+) | The README wording matches mcp-servers-for-revit, so compare the two before choosing one | MIT | C# | 2026-07-03 |
 | [RevitMCP](https://github.com/oakplank/RevitMCP) | pyRevit extension plus a Python server: a local web UI, or MCP over stdio for Claude Desktop, Claude Code and Codex | Needs pyRevit; one of the older projects here (March 2025) and still updated | MIT | Python | 2026-10-28 |
 | [revit-mcp-server (Demolinator)](https://github.com/Demolinator/revit-mcp-server) | MCP server for Revit 2024 to 2027 through pyRevit, with 48 tools covering design, editing, analysis, clash detection, MEP, interop and documentation | Needs pyRevit; tool count is the project's own; created February 2026 | MIT | Python | 2026-11-16 |
 | [RevitMCPSDK](https://github.com/DTDucas/RevitMCPSDK) | Software development kit for writing your own Revit plugins that talk MCP over JSON-RPC 2.0 | A developer kit, not a ready-made assistant connector | MIT | C# | 2026-08-25 |
 | [APS Revit MCP tools bundle](https://github.com/autodesk-platform-services/aps-sample-revit-mcp-tools-bundle) | Official Autodesk sample AppBundle for the Automation API for Revit 2027 that runs custom tools on Revit cloud models | A sample for developers, not a supported product; the tools half of a pair with the APS Revit Automation MCP server | MIT | C# | 2026-06-17 |
+| [Revit MCP (Delures)](https://github.com/Delures/revit-mcp) | C# MCP server with 22 tools and an embedded C# engine for Revit 2019 to 2027: reads the model, creates elements, checks clashes and runs arbitrary C# in a live Revit session | Running arbitrary code inside Revit is powerful and risky; created November 2026 | MIT | C# | 2026-12-07 |
 | [APS Revit Automation MCP server](https://github.com/autodesk-platform-services/aps-sample-mcp-server-revit-automation) | Official Autodesk sample remote (HTTP) MCP server that lets assistants such as Claude automate Revit through the APS Automation API | A sample to learn from; it runs against Autodesk's cloud Automation API rather than a Revit on your desktop | MIT | C# | 2026-03-09 |
 | [AutoConst Revit MCP](https://github.com/hamzaabduljabbar/autoconst-revit-mcp) | Plain-English questions and actions on a Revit model (read, build, colour, audit, export), aimed at BIM, quantity surveying and estimating | A single-maintainer project; any quantities it reports need an estimator's check | MIT | Python | 2026-11-21 |
-| [Revit MCP (Delures)](https://github.com/Delures/revit-mcp) | C# MCP server with 22 tools and an embedded C# engine for Revit 2019 to 2027: reads the model, creates elements, checks clashes and runs arbitrary C# in a live Revit session | Running arbitrary code inside Revit is powerful and risky; created November 2026 | MIT | C# | 2026-11-30 |
 
 ### Archicad, Tekla and structural
 
@@ -55,11 +55,11 @@ Archicad servers mostly sit on the Tapir add-on; Tekla and ETABS entries are few
 | Server | What it does in a construction workflow | Caveat | Licence | Language | Last commit |
 | --- | --- | --- | --- | --- | --- |
 | [Tapir Archicad MCP](https://github.com/SzamosiMate/tapir-archicad-MCP) | Exposes every command of the Tapir add-on as an automatically generated MCP tool, so an assistant can explore and drive Archicad projects | Needs the Tapir add-on installed in Archicad | MIT | Python | 2026-12-01 |
-| [Tekla MCP Server](https://github.com/teknovizier/tekla_mcp_server) | Tekla Structures MCP server for tool-based modelling automation through natural language, with an automated test suite | GPL-3.0, so software you distribute that builds on it must stay open; needs Tekla Structures | GPL-3.0 | Python | 2026-12-01 |
+| [Tekla MCP Server](https://github.com/teknovizier/tekla_mcp_server) | Tekla Structures MCP server for tool-based modelling automation through natural language, with an automated test suite | GPL-3.0, so software you distribute that builds on it must stay open; needs Tekla Structures | GPL-3.0 | Python | 2026-12-03 |
 | [archicad-mcp (lgradisar)](https://github.com/lgradisar/archicad-mcp) | MCP server for Archicad that turns each Tapir command into one tool, built automatically from the command definitions | Needs the Tapir add-on and overlaps with Tapir Archicad MCP | MIT | JavaScript | 2026-09-30 |
+| [Archicad-MCP (alesdev88)](https://github.com/alesdev88/Archicad-MCP) | Connects an MCP client to a running Archicad 29 (30 also works) on macOS and Windows, with delivery-readiness checks from YAML rules plus the JSON API | Created July 2026; check the rule format fits your office standards | MIT | JavaScript | 2026-12-07 |
 | [ETABS docs search](https://github.com/PriyankGodhat/etabs-mcp-server-local-embeddings) *(no commits in 12+ months)* | MCP server that searches your own ETABS documentation with local embeddings, so nothing is sent to a hosted embedding service | Searches documents you supply; it does not drive ETABS or run analysis, and its commits stop in May 2025 | MIT | TypeScript | 2025-05-05 |
-| [Archicad-MCP (alesdev88)](https://github.com/alesdev88/Archicad-MCP) | Connects an MCP client to a running Archicad 29 (30 also works) on macOS and Windows, with delivery-readiness checks from YAML rules plus the JSON API | Created July 2026; check the rule format fits your office standards | MIT | JavaScript | 2026-12-01 |
-| [tekla-mcp-server (tempalg1n)](https://github.com/tempalg1n/tekla-mcp-server) | Tekla Structures MCP server that reads and analyses the open model and, after a preview, edits it and its drawings | Its README marks v0.9.0 as early development | MIT | C# | 2026-11-24 |
+| [tekla-mcp-server (tempalg1n)](https://github.com/tempalg1n/tekla-mcp-server) | Tekla Structures MCP server that reads and analyses the open model and, after a preview, edits it and its drawings | Its README marks v0.9.0 as early development | MIT | C# | 2026-12-07 |
 | [archicad-mcp-connector](https://github.com/davidharutyunyan/archicad-mcp-connector) | C++ add-on based server for Archicad 26 to 29; its README counts about 260 tools in 21 families, plus captured views of the result | Tool counts are the project's own; created October 2026 | MIT | C++ | 2026-10-24 |
 
 ### AutoCAD and Civil 3D
@@ -68,13 +68,13 @@ Drawing automation for DWG and DXF, live through COM or headless. Most can edit 
 
 | Server | What it does in a construction workflow | Caveat | Licence | Language | Last commit |
 | --- | --- | --- | --- | --- | --- |
-| [autocad-mcp (puran-water)](https://github.com/puran-water/autocad-mcp) | MCP server for AutoCAD LT with freehand AutoLISP execution, file-IPC and headless ezdxf backends, undo and redo | Its README describes it as part of the owner's own engineering workflow; AutoLISP execution runs code in your drawing session | MIT | Python | 2026-11-17 |
+| [autocad-mcp (puran-water)](https://github.com/puran-water/autocad-mcp) | MCP server for AutoCAD LT with freehand AutoLISP execution, file-IPC and headless ezdxf backends, undo and redo | Its README describes it as part of the owner's own engineering workflow; AutoLISP execution runs code in your drawing session | MIT | Python | 2026-12-06 |
 | [Autocad-MCP (U-C4N)](https://github.com/U-C4N/Autocad-MCP) | AutoCAD server for DWG and DXF: live AutoCAD through COM on Windows, or headless through ezdxf anywhere; its README counts 257 registered tools | Tool counts are the project's own; created April 2026 and moving fast | MIT | Python | 2026-11-06 |
 | [best-cad-mcp](https://github.com/LokmenoWer/best-cad-mcp) | Local, handle-based AutoCAD server for Windows: inspect a DWG, plan guarded edits, validate and export visual evidence | Needs AutoCAD on Windows; created June 2026 | MIT | Python | 2026-11-18 |
 | [autocad-mcp (ed-fos)](https://github.com/ed-fos/autocad-mcp) | In-process add-in server for AutoCAD 2027 and AutoCAD Architecture with 159 tools, including walls, doors, windows, spaces and slabs | Needs AutoCAD 2027; created September 2026 | Apache-2.0 | C# | 2026-11-04 |
 | [autocad-mcp (thewisekape)](https://github.com/thewisekape/autocad-mcp) | Unified AutoCAD server combining file IPC, COM and headless DXF backends, with 22 tools and about 130 operations | All activity falls in a two-day window in April 2026, so treat as early | Apache-2.0 | Python | 2026-04-05 |
-| [Horizun Civil 3D MCP](https://github.com/HorizunGroup/horizun-civil3d-mcp) | Civil 3D bridge with typed, dry-run, confirmed and re-verified writes, including surface comparisons and corridor targets | Needs Civil 3D; version 0.9.x per its README | Apache-2.0 | C# | 2026-11-03 |
-| [autocad-mcp (2ez4gcx)](https://github.com/2ez4gcx/autocad-mcp) | AI drafting of construction drawing sets in AutoCAD (architecture, structure, interior, electrical, plumbing) with quantities checked by AutoCAD and live Excel workbooks | Built around Vietnamese standards (TCVN) with English and Vietnamese docs; its structural calculation is preliminary by its own description | MIT | JavaScript | 2026-11-29 |
+| [Horizun Civil 3D MCP](https://github.com/HorizunGroup/horizun-civil3d-mcp) | Civil 3D bridge with typed, dry-run, confirmed and re-verified writes, including surface comparisons and corridor targets | Needs Civil 3D; version 0.9.x per its README | Apache-2.0 | C# | 2026-12-05 |
+| [autocad-mcp (2ez4gcx)](https://github.com/2ez4gcx/autocad-mcp) | AI drafting of construction drawing sets in AutoCAD (architecture, structure, interior, electrical, plumbing) with quantities checked by AutoCAD and live Excel workbooks | Built around Vietnamese standards (TCVN) with English and Vietnamese docs; its structural calculation is preliminary by its own description | MIT | JavaScript | 2026-12-07 |
 
 ### SketchUp, Rhino and Grasshopper
 
@@ -110,7 +110,7 @@ Clash detection and model federation through Navisworks and Speckle.
 | --- | --- | --- | --- | --- | --- |
 | [Navisworks_MCP](https://github.com/Aitology/Navisworks_MCP) | Two-part bridge for Navisworks: clash detection and grouping, selection and search sets, viewpoints, properties, colour overrides and more | No licence declared; needs Navisworks | none declared | C# | 2026-05-13 |
 | [navisworks-mcp (BhaveshY)](https://github.com/BhaveshY/navisworks-mcp) | Navisworks Manage 2024 and 2027 server covering model QA, clash detection, viewpoints, sectioning, TimeLiner 4D and Quantification | Created November 2026 | MIT | C# | 2026-11-10 |
-| [speckle-mcp (zohartito)](https://github.com/zohartito/speckle-mcp) | Read-only MCP server that browses Speckle projects, models, versions and object data | Read-only, so it cannot change anything; created August 2026 | MIT | Python | 2026-11-29 |
+| [speckle-mcp (zohartito)](https://github.com/zohartito/speckle-mcp) | Read-only MCP server that browses Speckle projects, models, versions and object data | Read-only, so it cannot change anything; created August 2026 | MIT | Python | 2026-12-06 |
 
 ### Project management and documents
 
@@ -142,7 +142,7 @@ Quantity calculators and takeoff connectors. Anything a server returns is a draf
 
 | Server | What it does in a construction workflow | Caveat | Licence | Language | Last commit |
 | --- | --- | --- | --- | --- | --- |
-| [construction-mcp](https://github.com/constructelligence-lab/construction-mcp) | Offline MCP server with cost codes, critical path, pay applications, change orders, earned value and quantity calculators | Maintained by us; planning aids that give drafts, not signed-off numbers | MIT | Python | 2026-12-01 |
+| [construction-mcp](https://github.com/constructelligence-lab/construction-mcp) | Offline MCP server with cost codes, critical path, pay applications, change orders, earned value and quantity calculators | Maintained by us; planning aids that give drafts, not signed-off numbers | MIT | Python | 2026-12-06 |
 | [takeoffmetric-mcp](https://github.com/tresor4k/takeoffmetric-mcp) | stdio MCP server that runs TakeoffMetric's 15 construction calculators and searches a table of estimating constants that each name a published source | A connector for one commercial product's engine | Custom ('Other') licence file; read it before reuse | JavaScript | 2026-10-13 |
 | [Land Takeoffs MCP](https://github.com/landtakeoffs/land-takeoffs-mcp) | Plugin that connects an assistant to the Land Takeoffs sitework product: send a civil plan set or DWG, DXF or LandXML file and get quantities with source sheet and confidence, plus an Excel bid sheet | A connector to a commercial hosted service, so your drawings leave your machine | MIT | unknown | 2026-11-21 |
 
