@@ -22,7 +22,7 @@ GitHub API, so you only supply the entry and an honest caveat.
 
 ## Rows
 
-`name,kind,url,category,what_it_does,caveat`. Use `github` for a repository and `link` for a specification, registry or vendor documentation page. Do not edit the generated table in `README.md`: run `python3 scripts/refresh.py` (set `GITHUB_TOKEN` to
+`name,kind,url,category,what_it_does,caveat`. Use `github` for a repository and `link` for a specification, registry or vendor documentation page (including the docs of a vendor's hosted server that has no public repository). Do not edit the generated table in `README.md`: run `python3 scripts/refresh.py` (set `GITHUB_TOKEN` to
 avoid rate limits), then `python3 scripts/validate.py`, and commit the results.
 
 ## House rules

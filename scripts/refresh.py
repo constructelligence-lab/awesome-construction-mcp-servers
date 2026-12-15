@@ -190,7 +190,7 @@ def render(entries: list[dict], missing: list[dict], generated_on: str) -> str:
     if listed:
         out.append("### Specs, registries and vendor docs")
         out.append("")
-        out.append("Not servers, but the places these servers get their definitions, credentials and discovery from.")
+        out.append("Not open-source servers: the places these servers get their definitions, credentials and discovery from, and vendors' hosted servers that have no public repository.")
         out.append("")
         out.append("| Resource | What it is | Caveat |")
         out.append("| --- | --- | --- |")
