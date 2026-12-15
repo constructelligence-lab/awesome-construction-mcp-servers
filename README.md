@@ -27,7 +27,7 @@ other, and some have no licence at all.
   live model or account.
 
 <!-- begin:index -->
-*60 servers checked against the GitHub API on 2026-12-14. Licence, language, last commit and archived status are read from the API, not typed by hand.*
+*60 servers checked against the GitHub API on 2026-12-15. Licence, language, last commit and archived status are read from the API, not typed by hand.*
 
 ### Revit and BIM authoring
 
@@ -43,7 +43,7 @@ Servers that let an assistant read and change a Revit model. This is the busiest
 | [RevitMCP](https://github.com/oakplank/RevitMCP) | pyRevit extension plus a Python server: a local web UI, or MCP over stdio for Claude Desktop, Claude Code and Codex | Needs pyRevit; one of the older projects here (March 2025) and still updated | MIT | Python | 2026-10-28 |
 | [revit-mcp-server (Demolinator)](https://github.com/Demolinator/revit-mcp-server) | MCP server for Revit 2024 to 2027 through pyRevit, with 48 tools covering design, editing, analysis, clash detection, MEP, interop and documentation | Needs pyRevit; tool count is the project's own; created February 2026 | MIT | Python | 2026-11-16 |
 | [RevitMCPSDK](https://github.com/DTDucas/RevitMCPSDK) | Software development kit for writing your own Revit plugins that talk MCP over JSON-RPC 2.0 | A developer kit, not a ready-made assistant connector | MIT | C# | 2026-08-25 |
-| [Revit MCP (Delures)](https://github.com/Delures/revit-mcp) | C# MCP server with 22 tools and an embedded C# engine for Revit 2019 to 2027: reads the model, creates elements, checks clashes and runs arbitrary C# in a live Revit session | Running arbitrary code inside Revit is powerful and risky; created November 2026 | MIT | C# | 2026-12-13 |
+| [Revit MCP (Delures)](https://github.com/Delures/revit-mcp) | C# MCP server with 22 tools and an embedded C# engine for Revit 2019 to 2027: reads the model, creates elements, checks clashes and runs arbitrary C# in a live Revit session | Running arbitrary code inside Revit is powerful and risky; created November 2026 | MIT | C# | 2026-12-14 |
 | [APS Revit MCP tools bundle](https://github.com/autodesk-platform-services/aps-sample-revit-mcp-tools-bundle) | Official Autodesk sample AppBundle for the Automation API for Revit 2027 that runs custom tools on Revit cloud models | A sample for developers, not a supported product; the tools half of a pair with the APS Revit Automation MCP server | MIT | C# | 2026-06-17 |
 | [APS Revit Automation MCP server](https://github.com/autodesk-platform-services/aps-sample-mcp-server-revit-automation) | Official Autodesk sample remote (HTTP) MCP server that lets assistants such as Claude automate Revit through the APS Automation API | A sample to learn from; it runs against Autodesk's cloud Automation API rather than a Revit on your desktop | MIT | C# | 2026-03-09 |
 | [AutoConst Revit MCP](https://github.com/hamzaabduljabbar/autoconst-revit-mcp) | Plain-English questions and actions on a Revit model (read, build, colour, audit, export), aimed at BIM, quantity surveying and estimating | A single-maintainer project; any quantities it reports need an estimator's check | MIT | Python | 2026-11-21 |
@@ -55,7 +55,7 @@ Archicad servers mostly sit on the Tapir add-on; Tekla and ETABS entries are few
 | Server | What it does in a construction workflow | Caveat | Licence | Language | Last commit |
 | --- | --- | --- | --- | --- | --- |
 | [Tapir Archicad MCP](https://github.com/SzamosiMate/tapir-archicad-MCP) | Exposes every command of the Tapir add-on as an automatically generated MCP tool, so an assistant can explore and drive Archicad projects | Needs the Tapir add-on installed in Archicad | MIT | Python | 2026-12-08 |
-| [Tekla MCP Server](https://github.com/teknovizier/tekla_mcp_server) | Tekla Structures MCP server for tool-based modelling automation through natural language, with an automated test suite | GPL-3.0, so software you distribute that builds on it must stay open; needs Tekla Structures | GPL-3.0 | Python | 2026-12-12 |
+| [Tekla MCP Server](https://github.com/teknovizier/tekla_mcp_server) | Tekla Structures MCP server for tool-based modelling automation through natural language, with an automated test suite | GPL-3.0, so software you distribute that builds on it must stay open; needs Tekla Structures | GPL-3.0 | Python | 2026-12-15 |
 | [archicad-mcp (lgradisar)](https://github.com/lgradisar/archicad-mcp) | MCP server for Archicad that turns each Tapir command into one tool, built automatically from the command definitions | Needs the Tapir add-on and overlaps with Tapir Archicad MCP | MIT | JavaScript | 2026-09-30 |
 | [Archicad-MCP (alesdev88)](https://github.com/alesdev88/Archicad-MCP) | Connects an MCP client to a running Archicad 29 (30 also works) on macOS and Windows, with delivery-readiness checks from YAML rules plus the JSON API | Created July 2026; check the rule format fits your office standards | MIT | JavaScript | 2026-12-11 |
 | [ETABS docs search](https://github.com/PriyankGodhat/etabs-mcp-server-local-embeddings) *(no commits in 12+ months)* | MCP server that searches your own ETABS documentation with local embeddings, so nothing is sent to a hosted embedding service | Searches documents you supply; it does not drive ETABS or run analysis, and its commits stop in May 2025 | MIT | TypeScript | 2025-05-05 |

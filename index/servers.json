@@ -1,6 +1,6 @@
 {
-  "generated_on": "2026-12-14",
-  "generated_at": "2026-12-14T15:26:56+00:00",
+  "generated_on": "2026-12-15",
+  "generated_at": "2026-12-15T01:18:09+00:00",
   "entries": [
     {
       "name": "mcp-servers-for-revit",
@@ -16,7 +16,7 @@
       "language": "C#",
       "last_commit": "2026-04-05",
       "created": "2026-02-08",
-      "stars": 503,
+      "stars": 504,
       "archived": false,
       "description": "\ud83d\udd25\ud83d\udca7\ud83e\udd16 Sparx fork of the mcp-servers-for-revit/revit-mcp project",
       "html_url": "https://github.com/mcp-servers-for-revit/mcp-servers-for-revit"
@@ -35,7 +35,7 @@
       "language": "TypeScript",
       "last_commit": "2026-02-25",
       "created": "2025-03-14",
-      "stars": 496,
+      "stars": 497,
       "archived": true,
       "description": "AI-Powered Revit Modeling",
       "html_url": "https://github.com/mcp-servers-for-revit/revit-mcp"
@@ -54,7 +54,7 @@
       "language": "C#",
       "last_commit": "2026-12-10",
       "created": "2026-08-02",
-      "stars": 118,
+      "stars": 119,
       "archived": false,
       "description": "Revit MCP server for Revit 2023\u20132027. Lets Claude, ChatGPT, Codex or any MCP client read, model, document and audit a Revit project; every write is rehearsed first and read back after the commit. Free and open source (Apache-2.0); a Pro edition and sister MCPs for Navisworks, Civil 3D, Power BI and MS Project are at horizunhub.com.",
       "html_url": "https://github.com/HorizunGroup/horizun-revit-mcp"
@@ -223,7 +223,7 @@
       "full_name": "Delures/revit-mcp",
       "licence": "MIT",
       "language": "C#",
-      "last_commit": "2026-12-13",
+      "last_commit": "2026-12-14",
       "created": "2026-11-20",
       "stars": 19,
       "archived": false,
@@ -318,7 +318,7 @@
       "full_name": "teknovizier/tekla_mcp_server",
       "licence": "GPL-3.0",
       "language": "Python",
-      "last_commit": "2026-12-12",
+      "last_commit": "2026-12-15",
       "created": "2025-06-10",
       "stars": 82,
       "archived": false,
@@ -377,7 +377,7 @@
       "language": "Python",
       "last_commit": "2026-12-06",
       "created": "2025-03-20",
-      "stars": 761,
+      "stars": 762,
       "archived": false,
       "description": "MCP server for AutoCAD LT v3.1: freehand AutoLISP execution, 8 consolidated tools, File IPC + ezdxf backends, focus-free dispatch, undo/redo, P&ID symbols, and robust IPC with ESC prefix and UTF-8 fallback. Companion agent skill: puran-water/autocad-drafting",
       "html_url": "https://github.com/puran-water/autocad-mcp"
@@ -396,7 +396,7 @@
       "language": "Python",
       "last_commit": "2026-12-11",
       "created": "2026-04-27",
-      "stars": 569,
+      "stars": 571,
       "archived": false,
       "description": "AutoCAD MCP server for AI agents (Claude, Cursor, any MCP client): 240+ tools to draw, edit and read DWG/DXF drawings. Live AutoCAD via COM, or headless with ezdxf \u2014 no AutoCAD needed. Mechanical sheets with ISO GD&T and tolerances, P&ID (ISA-5.1), floor plans, pipe and cable takeoffs.",
       "html_url": "https://github.com/U-C4N/Autocad-MCP"
@@ -434,7 +434,7 @@
       "language": "C#",
       "last_commit": "2026-11-04",
       "created": "2026-09-25",
-      "stars": 24,
+      "stars": 25,
       "archived": false,
       "description": "MCP server for AutoCAD 2027 and AutoCAD Architecture - 150+ tools over an in-process add-in",
       "html_url": "https://github.com/ed-fos/autocad-mcp"
@@ -510,7 +510,7 @@
       "language": "Ruby",
       "last_commit": "2026-04-25",
       "created": "2025-03-13",
-      "stars": 616,
+      "stars": 617,
       "archived": false,
       "description": "Sketchup Model Context Protocol",
       "html_url": "https://github.com/mhyrr/sketchup-mcp"
