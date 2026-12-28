@@ -27,7 +27,7 @@ other, and some have no licence at all.
   live model or account.
 
 <!-- begin:index -->
-*61 servers checked against the GitHub API on 2026-12-28. Licence, language, last commit and archived status are read from the API, not typed by hand.*
+*62 servers checked against the GitHub API on 2026-12-28. Licence, language, last commit and archived status are read from the API, not typed by hand.*
 
 ### Revit and BIM authoring
 
@@ -72,7 +72,7 @@ Drawing automation for DWG and DXF, live through COM or headless. Most can edit 
 | [Autocad-MCP (U-C4N)](https://github.com/U-C4N/Autocad-MCP) | AutoCAD server for DWG and DXF: live AutoCAD through COM on Windows, or headless through ezdxf anywhere; its README counts 257 registered tools | Tool counts are the project's own; created April 2026 and moving fast | MIT | Python | 2026-12-22 |
 | [best-cad-mcp](https://github.com/LokmenoWer/best-cad-mcp) | Local, handle-based AutoCAD server for Windows: inspect a DWG, plan guarded edits, validate and export visual evidence | Needs AutoCAD on Windows; created June 2026 | MIT | Python | 2026-12-28 |
 | [autocad-mcp (ed-fos)](https://github.com/ed-fos/autocad-mcp) | In-process add-in server for AutoCAD 2027 and AutoCAD Architecture with 159 tools, including walls, doors, windows, spaces and slabs | Needs AutoCAD 2027; created September 2026 | Apache-2.0 | C# | 2026-12-16 |
-| [autocad-mcp (2ez4gcx)](https://github.com/2ez4gcx/autocad-mcp) | AI drafting of construction drawing sets in AutoCAD (architecture, structure, interior, electrical, plumbing) with quantities checked by AutoCAD and live Excel workbooks | Built around Vietnamese standards (TCVN) with English and Vietnamese docs; its structural calculation is preliminary by its own description | MIT | JavaScript | 2026-12-22 |
+| [autocad-mcp (2ez4gcx)](https://github.com/2ez4gcx/autocad-mcp) | AI drafting of construction drawing sets in AutoCAD (architecture, structure, interior, electrical, plumbing) with quantities checked by AutoCAD and live Excel workbooks | Built around Vietnamese standards (TCVN) with English and Vietnamese docs; its structural calculation is preliminary by its own description | MIT | JavaScript | 2026-12-28 |
 | [autocad-mcp (thewisekape)](https://github.com/thewisekape/autocad-mcp) | Unified AutoCAD server combining file IPC, COM and headless DXF backends, with 22 tools and about 130 operations | All activity falls in a two-day window in April 2026, so treat as early | Apache-2.0 | Python | 2026-04-05 |
 | [Horizun Civil 3D MCP](https://github.com/HorizunGroup/horizun-civil3d-mcp) | Civil 3D bridge with typed, dry-run, confirmed and re-verified writes, including surface comparisons and corridor targets | Needs Civil 3D; version 0.9.x per its README | Apache-2.0 | C# | 2026-12-05 |
 
@@ -95,6 +95,7 @@ Servers that read, check or author IFC files without needing the authoring appli
 
 | Server | What it does in a construction workflow | Caveat | Licence | Language | Last commit |
 | --- | --- | --- | --- | --- | --- |
+| [OpenConstructionDesign](https://github.com/datadrivenconstruction/OpenConstructionDesign) | CAD-BIM editor with its own MCP server: reads and edits building models, imports and exports IFC | Entry by the project's authors; public since November 2026, so still young; the macOS build is a beta | AGPL-3.0 | Rust | 2026-12-28 |
 | [openbim-mcp](https://github.com/helenkwok/openbim-mcp) *(no commits in 12+ months)* | Converts IFC files to fragment format, loads fragments and queries BIM data by category | Commits stop in September 2025 | MIT | TypeScript | 2025-09-18 |
 | [ifcMCP](https://github.com/smartaec/ifcMCP) *(no commits in 12+ months)* | Python MCP server built on IfcOpenShell and FastMCP with tools to list entities and read their properties | All commits fall on one day in June 2025; a reference rather than a maintained tool | Apache-2.0 | Python | 2025-06-08 |
 | [ifcx-mcp](https://github.com/louistrue/ifcx-mcp) | Authors IFC5 / IFCX building models through an assistant: spatial structure, geometry, materials and classification | Targets the newer IFC5 / IFCX format rather than the IFC4 files most tools use; no licence declared | none declared | TypeScript | 2026-04-12 |

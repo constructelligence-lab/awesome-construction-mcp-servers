@@ -1,6 +1,6 @@
 {
   "generated_on": "2026-12-28",
-  "generated_at": "2026-12-28T16:09:21+00:00",
+  "generated_at": "2026-12-28T21:04:04+00:00",
   "entries": [
     {
       "name": "mcp-servers-for-revit",
@@ -396,7 +396,7 @@
       "language": "Python",
       "last_commit": "2026-12-22",
       "created": "2026-04-27",
-      "stars": 744,
+      "stars": 745,
       "archived": false,
       "description": "AutoCAD MCP server for AI agents (Claude, Cursor, any MCP client): 240+ tools to draw, edit and read DWG/DXF drawings. Live AutoCAD via COM, or headless with ezdxf \u2014 no AutoCAD needed. Mechanical sheets with ISO GD&T and tolerances, P&ID (ISA-5.1), floor plans, pipe and cable takeoffs.",
       "html_url": "https://github.com/U-C4N/Autocad-MCP"
@@ -489,7 +489,7 @@
       "full_name": "2ez4gcx/autocad-mcp",
       "licence": "MIT",
       "language": "JavaScript",
-      "last_commit": "2026-12-22",
+      "last_commit": "2026-12-28",
       "created": "2026-11-03",
       "stars": 21,
       "archived": false,
@@ -742,6 +742,25 @@
       "archived": false,
       "description": "Convert IFC, DXF and DWG to Excel, CSV, JSON, SQLite and GLB. Quantity take-off, cost estimates, QC, IDS checks, model diff, MCP server.",
       "html_url": "https://github.com/constructelligence-lab/bim2data"
+    },
+    {
+      "name": "OpenConstructionDesign",
+      "kind": "github",
+      "url": "https://github.com/datadrivenconstruction/OpenConstructionDesign",
+      "category": "IFC and openBIM",
+      "what_it_does": "CAD-BIM editor with its own MCP server: reads and edits building models, imports and exports IFC",
+      "caveat": "Entry by the project's authors; public since November 2026, so still young; the macOS build is a beta",
+      "licence_note": "",
+      "status": "verified",
+      "full_name": "datadrivenconstruction/OpenConstructionDesign",
+      "licence": "AGPL-3.0",
+      "language": "Rust",
+      "last_commit": "2026-12-28",
+      "created": "2026-11-19",
+      "stars": 314,
+      "archived": false,
+      "description": "Open-source CAD-BIM editor where you and your AI build the same model with the same 241 tools: desktop, browser, CLI, MCP, IFC in/out, ERP link.",
+      "html_url": "https://github.com/datadrivenconstruction/OpenConstructionDesign"
     },
     {
       "name": "Navisworks_MCP",
